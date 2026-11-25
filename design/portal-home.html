@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>考生首页 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.hero{background:linear-gradient(120deg,#12245C,#1B4FD8 70%);color:#fff;border-radius:16px;padding:26px 28px;
+  display:grid;grid-template-columns:1.35fr .65fr;gap:20px}
+.hero h1{color:#fff;font-size:25px}
+.hero p{color:#BCCCF4;font-size:13px;margin-top:10px;line-height:1.8}
+.hero .side{background:rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;backdrop-filter:blur(4px)}
+.hero .side .n{font-size:26px;font-weight:700;color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.plan{overflow:hidden}
+.plan .cover{height:132px;background:linear-gradient(135deg,#1B4FD8,#4B7CF3);position:relative}
+.plan .cover span{position:absolute;left:12px;top:12px}
+.plan h3{font-size:15.5px;margin-bottom:6px}
+.plan .meta{font-size:12.5px;color:var(--muted);display:flex;gap:14px;margin-top:8px}
+.plan .fee{color:var(--accent);font-weight:700;font-size:16px}
+.list{display:grid;gap:12px}
+.item{display:flex;gap:12px;align-items:center;border-bottom:1px solid #F0F4FA;padding-bottom:12px}
+.item:last-child{border:0;padding-bottom:0}
+.item .ic{width:36px;height:36px;border-radius:10px;background:var(--soft);color:var(--primary);display:grid;place-items:center;font-size:13px;font-weight:600}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-top:16px}
+</style></head>
+<body>
+<nav class="nav">
+  <div class="logo"><i>证</i>职考通</div>
+  <a class="on" href="portal-home.html">首页</a><a href="portal-register.html">我的报名</a>
+  <a href="portal-practice.html">题库练习</a><a href="portal-mock.html">模拟考试</a>
+  <a href="#">我的成绩</a><a href="#">学情报告</a>
+  <span class="spacer"></span>
+  <div class="row small"><span class="muted">2026-10-31</span><div class="avatar">张</div><b>张伟</b>
+    <span class="tag t-main">考生</span></div>
+</nav>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>2026 年上半年职业资格考试报名进行中</h1>
+      <p>本期开放「企业人力资源管理师」「电工」「健康管理师」三个工种，考生可同时报考两个科目。材料审核一般 1 个工作日内完成，通过后即可缴费并生成准考证。</p>
+      <div class="row" style="margin-top:18px"><button class="btn accent">立即报名</button>
+        <button class="btn" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff">查看材料清单</button></div>
+    </div>
+    <div class="side">
+      <div class="small" style="color:#C9D6F5">距离本批次报名截止</div>
+      <div class="n mono">18 <span style="font-size:14px;font-weight:400">天</span> 06:24:11</div>
+      <div class="small" style="color:#C9D6F5;margin-top:10px">我的待办</div>
+      <div class="small" style="margin-top:4px">材料补正 1 项 · 待缴费 1 笔</div>
+    </div>
+  </div>
+
+  <h2 style="font-size:18px;margin:22px 0 12px">正在报名的考试计划</h2>
+  <div class="cards">
+    <div class="card plan"><div class="cover"><span class="tag t-main" style="background:#fff">报名中</span></div>
+      <div class="pad"><h3>企业人力资源管理师（三级）</h3>
+        <div class="small muted">理论 + 实操 · 机考</div>
+        <div class="meta"><span>考试 2026-12-19</span><span>材料 3 项</span></div>
+        <div class="row" style="margin-top:12px"><span class="fee">¥ 380.00</span><span class="spacer"></span><button class="btn ghost">查看详情</button></div>
+      </div></div>
+    <div class="card plan"><div class="cover" style="background:linear-gradient(135deg,#0E7A5F,#2FB98A)"><span class="tag t-ok" style="background:#fff">报名中</span></div>
+      <div class="pad"><h3>电工（四级）· 低压运行</h3>
+        <div class="small muted">理论 + 实操 · 现场考核</div>
+        <div class="meta"><span>考试 2026-12-26</span><span>材料 4 项</span></div>
+        <div class="row" style="margin-top:12px"><span class="fee">¥ 460.00</span><span class="spacer"></span><button class="btn ghost">查看详情</button></div>
+      </div></div>
+    <div class="card plan"><div class="cover" style="background:linear-gradient(135deg,#B26A00,#E8A03C)"><span class="tag t-wait" style="background:#fff">即将截止</span></div>
+      <div class="pad"><h3>健康管理师（三级）</h3>
+        <div class="small muted">理论 · 机考</div>
+        <div class="meta"><span>考试 2026-12-12</span><span>材料 3 项</span></div>
+        <div class="row" style="margin-top:12px"><span class="fee">¥ 420.00</span><span class="spacer"></span><button class="btn ghost">查看详情</button></div>
+      </div></div>
+  </div>
+
+  <div class="two">
+    <div class="card pad">
+      <div class="row" style="margin-bottom:14px"><h3>我的学习进度</h3><span class="spacer"></span>
+        <a class="small" style="color:var(--primary)">去练习</a></div>
+      <div class="list">
+        <div class="item"><div class="ic">人力</div><div style="flex:1">
+          <div class="row"><b>人力资源规划与招聘</b><span class="spacer"></span><span class="small muted">128 / 160</span></div>
+          <div class="bar" style="margin-top:8px"><i style="width:80%"></i></div></div></div>
+        <div class="item"><div class="ic">绩效</div><div style="flex:1">
+          <div class="row"><b>绩效与薪酬管理</b><span class="spacer"></span><span class="small muted">56 / 120</span></div>
+          <div class="bar" style="margin-top:8px"><i style="width:46%"></i></div></div></div>
+        <div class="item"><div class="ic">法规</div><div style="flex:1">
+          <div class="row"><b>劳动法规与职业道德</b><span class="spacer"></span><span class="small muted">32 / 90</span></div>
+          <div class="bar" style="margin-top:8px"><i style="width:35%;background:var(--warning)"></i></div></div></div>
+      </div>
+    </div>
+    <div class="card pad">
+      <div class="row" style="margin-bottom:12px"><h3>公告</h3><span class="spacer"></span><a class="small" style="color:var(--primary)">全部</a></div>
+      <div class="list small">
+        <div class="item"><div style="flex:1"><b style="font-size:13.5px">2026 上半年批次报名须知</b>
+          <div class="muted">材料首次提交需为彩色扫描件，单张不超过 5MB</div></div><span class="muted">10-28</span></div>
+        <div class="item"><div style="flex:1"><b style="font-size:13.5px">模考系统升级通知</b>
+          <div class="muted">新增 10 分钟内申诉重判入口</div></div><span class="muted">10-24</span></div>
+        <div class="item"><div style="flex:1"><b style="font-size:13.5px">准考证下载说明</b>
+          <div class="muted">缴费成功后次日 9:00 开放下载</div></div><span class="muted">10-20</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>机构看板 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+html,body{height:100%;overflow:hidden}
+.content{height:calc(100vh - 58px);padding:14px 20px;display:flex;flex-direction:column;gap:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.charts{flex:1;display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:0}
+.chart{display:flex;flex-direction:column;padding:12px 14px;min-height:0}
+.chart h3{font-size:13.5px;display:flex;align-items:center;gap:8px}
+.chart h3 span{margin-left:auto;font-size:11.5px;color:var(--muted);font-weight:400}
+.chart .body{flex:1;min-height:0;margin-top:8px;display:flex;align-items:flex-end;gap:8px}
+.bars{display:flex;align-items:flex-end;gap:10px;width:100%;height:100%}
+.bars div{flex:1;background:linear-gradient(180deg,#4B7CF3,#1B4FD8);border-radius:6px 6px 0 0;position:relative}
+.bars div b{position:absolute;top:-18px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted);font-weight:500}
+.x-axis{display:flex;gap:10px;margin-top:6px}
+.x-axis span{flex:1;text-align:center;font-size:11px;color:var(--muted)}
+.legend{display:flex;gap:12px;font-size:11.5px;color:var(--muted);margin-top:6px}
+.legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:5px}
+.hbars{width:100%;display:grid;gap:9px}
+.hbars .r{display:flex;align-items:center;gap:8px;font-size:12px}
+.hbars .r span{width:96px;color:var(--muted)}
+.hbars .r .bar{flex:1}
+.hbars .r b{width:38px;text-align:right;font-size:12px;color:var(--ink)}
+.donut{display:flex;align-items:center;gap:14px;height:100%}
+.donut .lg{font-size:12px;color:var(--muted);line-height:2}
+.donut .lg i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:6px}
+.rank{width:100%;font-size:12.5px}
+.rank td{padding:7px 4px;border-bottom:1px dashed #F0F4FA}
+.rank td:last-child{text-align:right;font-weight:600;color:var(--ink)}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><i>考</i>职考通 · 机构管理</div>
+    <div class="grp">总览</div>
+    <a class="on" href="admin-dashboard.html"><b></b>数据看板</a>
+    <div class="grp">考务</div>
+    <a href="#"><b></b>考试计划</a>
+    <a href="#"><b></b>报名管理</a>
+    <a href="#"><b></b>成绩管理</a>
+    <a href="#"><b></b>通过率统计</a>
+    <div class="grp">题库</div>
+    <a href="admin-question.html"><b></b>题目维护</a>
+    <a href="#"><b></b>章节与知识点</a>
+    <div class="grp">系统</div>
+    <a href="#"><b></b>用户管理</a><a href="#"><b></b>角色与分配菜单</a>
+    <a href="#"><b></b>公告通知</a><a href="#"><b></b>操作日志</a>
+  </aside>
+  <div class="main">
+    <div class="top"><div class="small muted">总览 / 数据看板</div>
+      <div class="row"><span class="tag t-main">机构管理员</span><div class="avatar">周</div><b class="small">周敏</b><a class="small muted">退出</a></div></div>
+    <div class="content">
+      <div class="kpis">
+        <div class="kpi"><div class="label">本期报名人数</div><div class="value mono">1,286</div><div class="foot">较上期 +12.4%</div></div>
+        <div class="kpi"><div class="label">待审核</div><div class="value mono" style="color:var(--warning)">37</div><div class="foot">超 24h 未处理 4</div></div>
+        <div class="kpi"><div class="label">已缴费</div><div class="value mono" style="color:var(--success)">1,104</div><div class="foot">缴费率 85.8%</div></div>
+        <div class="kpi"><div class="label">整体通过率</div><div class="value mono">76.3%</div><div class="foot">较上期 +3.1pt</div></div>
+      </div>
+
+      <div class="charts">
+        <div class="card chart" style="grid-row:span 1">
+          <h3>近 6 期报名与通过人数<span>人</span></h3>
+          <div class="body"><div class="bars">
+            <div style="height:52%"><b>682</b></div><div style="height:63%"><b>824</b></div>
+            <div style="height:58%"><b>760</b></div><div style="height:74%"><b>968</b></div>
+            <div style="height:88%"><b>1142</b></div><div style="height:100%"><b>1286</b></div>
+          </div></div>
+          <div class="x-axis"><span>2025下</span><span>2026上</span><span>补考1</span><span>补考2</span><span>2026上2</span><span>本期</span></div>
+        </div>
+
+        <div class="card chart">
+          <h3>报名状态分布<span>共 1286</span></h3>
+          <div class="body"><div class="donut">
+            <svg width="104" height="104" viewBox="0 0 42 42">
+              <circle cx="21" cy="21" r="15.9" fill="none" stroke="#EAF0FF" stroke-width="7"></circle>
+              <circle cx="21" cy="21" r="15.9" fill="none" stroke="#12A150" stroke-width="7" stroke-dasharray="66 34" stroke-dashoffset="25"></circle>
+              <circle cx="21" cy="21" r="15.9" fill="none" stroke="#1B4FD8" stroke-width="7" stroke-dasharray="18 82" stroke-dashoffset="59"></circle>
+              <circle cx="21" cy="21" r="15.9" fill="none" stroke="#E8A03C" stroke-width="7" stroke-dasharray="10 90" stroke-dashoffset="41"></circle>
+            </svg>
+            <div class="lg"><div><i style="background:#12A150"></i>已缴费 1,104</div>
+              <div><i style="background:#1B4FD8"></i>待缴费 232</div>
+              <div><i style="background:#E8A03C"></i>待审核 37</div>
+              <div><i style="background:#D93A3A"></i>已退回 61</div></div>
+          </div></div>
+        </div>
+
+        <div class="card chart">
+          <h3>各工种通过率<span>本期</span></h3>
+          <div class="body"><div class="hbars">
+            <div class="r"><span>人力资源师</span><div class="bar"><i style="width:81%"></i></div><b>81%</b></div>
+            <div class="r"><span>健康管理师</span><div class="bar"><i style="width:74%"></i></div><b>74%</b></div>
+            <div class="r"><span>电工</span><div class="bar"><i style="width:63%;background:#E8A03C"></i></div><b>63%</b></div>
+            <div class="r"><span>保育师</span><div class="bar"><i style="width:79%"></i></div><b>79%</b></div>
+            <div class="r"><span>茶艺师</span><div class="bar"><i style="width:86%"></i></div><b>86%</b></div>
+          </div></div>
+        </div>
+
+        <div class="card chart">
+          <h3>近 7 日练习量<span>题次</span></h3>
+          <div class="body"><div class="bars">
+            <div style="height:48%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>1420</b></div>
+            <div style="height:62%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>1836</b></div>
+            <div style="height:55%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>1622</b></div>
+            <div style="height:78%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>2310</b></div>
+            <div style="height:70%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>2074</b></div>
+            <div style="height:92%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>2732</b></div>
+            <div style="height:84%;background:linear-gradient(180deg,#8FB0F8,#5C86EE)"><b>2498</b></div>
+          </div></div>
+          <div class="x-axis"><span>10-25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+        </div>
+
+        <div class="card chart">
+          <h3>审核时效分布<span>小时</span></h3>
+          <div class="body"><div class="hbars">
+            <div class="r"><span>≤ 2h</span><div class="bar"><i style="width:42%"></i></div><b>42%</b></div>
+            <div class="r"><span>2-8h</span><div class="bar"><i style="width:33%"></i></div><b>33%</b></div>
+            <div class="r"><span>8-24h</span><div class="bar"><i style="width:17%"></i></div><b>17%</b></div>
+            <div class="r"><span>&gt; 24h</span><div class="bar"><i style="width:8%;background:#D93A3A"></i></div><b>8%</b></div>
+          </div></div>
+        </div>
+
+        <div class="card chart">
+          <h3>薄弱知识点 Top5<span>错误率</span></h3>
+          <div class="body"><table class="rank">
+            <tr><td>薪酬结构设计</td><td>62%</td></tr>
+            <tr><td>马尔可夫供给预测</td><td>58%</td></tr>
+            <tr><td>低压电气安全距离</td><td>54%</td></tr>
+            <tr><td>绩效面谈技巧</td><td>47%</td></tr>
+            <tr><td>劳动合同解除条件</td><td>43%</td></tr>
+          </table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

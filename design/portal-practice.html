@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>题库练习 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.layout{display:grid;grid-template-columns:220px 1fr 260px;gap:16px}
+.chap{padding:6px 0}
+.chap a{display:flex;align-items:center;gap:8px;padding:9px 14px;font-size:13px;border-left:3px solid transparent;color:#4C5F7D}
+.chap a.on{background:var(--soft);color:var(--primary);font-weight:600;border-color:var(--primary)}
+.chap a span{margin-left:auto;font-size:11.5px;color:var(--muted)}
+.q{font-size:15.5px;line-height:1.85;margin:6px 0 16px;color:var(--ink)}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;cursor:pointer}
+.opt.on{border-color:var(--primary);background:#F7FAFF}
+.opt.ok{border-color:#9FD9B6;background:#F3FCF6}
+.opt .k{width:22px;height:22px;border-radius:6px;background:#EEF2F8;color:#54657F;display:grid;place-items:center;font-size:12px;font-weight:600;flex-shrink:0}
+.opt.on .k{background:var(--primary);color:#fff}.opt.ok .k{background:var(--success);color:#fff}
+.analysis{background:#F3FCF6;border:1px solid #CDEBD8;border-radius:10px;padding:12px 14px;font-size:13px;color:#1B5E3C;line-height:1.8}
+.stat{display:flex;justify-content:space-between;font-size:12.5px;padding:7px 0;border-bottom:1px dashed #EDF1F8}
+.stat:last-child{border:0}
+.wrong{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #F0F4FA;font-size:13px}
+</style></head>
+<body>
+<nav class="nav"><div class="logo"><i>证</i>职考通</div>
+  <a href="portal-home.html">首页</a><a href="portal-register.html">我的报名</a>
+  <a class="on" href="portal-practice.html">题库练习</a><a href="portal-mock.html">模拟考试</a><a href="#">我的成绩</a>
+  <span class="spacer"></span><div class="row small"><div class="avatar">张</div><b>张伟</b></div></nav>
+<div class="wrap">
+  <div class="row" style="margin-bottom:14px"><h2>章节练习</h2><span class="spacer"></span>
+    <div class="select">企业人力资源管理师 · 三级<span>▾</span></div>
+    <button class="btn">切换到错题本</button></div>
+  <div class="layout">
+    <div class="card" style="overflow:hidden">
+      <div class="pad" style="padding-bottom:6px"><b style="font-size:13.5px">章节</b></div>
+      <div class="chap">
+        <a class="on" href="#">人力资源规划<span>160</span></a>
+        <a href="#">招聘与配置<span>142</span></a>
+        <a href="#">培训与开发<span>118</span></a>
+        <a href="#">绩效管理<span>126</span></a>
+        <a href="#">薪酬福利管理<span>134</span></a>
+        <a href="#">劳动关系管理<span>96</span></a>
+      </div>
+    </div>
+
+    <div class="card pad">
+      <div class="row small muted" style="margin-bottom:10px">
+        <span class="tag t-main">单选题</span><span>第 12 / 160 题</span><span class="spacer"></span>
+        <span>本题已用时 00:38</span></div>
+      <div class="q">企业在进行人力资源需求预测时，先根据历史数据推算未来业务量，再据此推算所需人数。这种方法属于（　　）。</div>
+      <div class="opt"><span class="k">A</span><div>德尔菲法</div></div>
+      <div class="opt on"><span class="k">B</span><div>比率分析法</div></div>
+      <div class="opt"><span class="k">C</span><div>回归分析法</div></div>
+      <div class="opt"><span class="k">D</span><div>岗位分析法</div></div>
+      <div class="analysis"><b>正确答案：B</b><br>
+        比率分析法以历史业务量与人员数量的比值作为基准，按未来业务量推算人员需求；德尔菲法依靠专家多轮匿名打分，不属于数据推算。</div>
+      <div class="row" style="margin-top:16px"><button class="btn">上一题</button>
+        <button class="btn">收藏</button><span class="spacer"></span>
+        <button class="btn primary">下一题</button></div>
+    </div>
+
+    <div>
+      <div class="card pad">
+        <h3 style="font-size:15px;margin-bottom:10px">本次练习</h3>
+        <div class="stat"><span class="muted">已答</span><b class="mono">12 题</b></div>
+        <div class="stat"><span class="muted">正确</span><b class="mono" style="color:var(--success)">10 题</b></div>
+        <div class="stat"><span class="muted">正确率</span><b class="mono">83.3%</b></div>
+        <div class="stat"><span class="muted">平均耗时</span><b class="mono">42 秒</b></div>
+        <div class="bar" style="margin-top:12px"><i style="width:7.5%"></i></div>
+        <div class="small muted" style="margin-top:6px">本章进度 12 / 160</div>
+      </div>
+      <div class="card pad" style="margin-top:14px">
+        <div class="row" style="margin-bottom:6px"><h3 style="font-size:15px">最近错题</h3><span class="spacer"></span>
+          <a class="small" style="color:var(--primary)">全部 6 题</a></div>
+        <div class="wrong"><span class="tag t-no">错</span><div>人力资源供给预测中，马尔可夫模型主要用于…</div></div>
+        <div class="wrong"><span class="tag t-no">错</span><div>结构化面试的评分表通常包含…</div></div>
+        <div class="wrong" style="border:0"><span class="tag t-no">错</span><div>劳动合同期限三个月以上不满一年的，试用期…</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

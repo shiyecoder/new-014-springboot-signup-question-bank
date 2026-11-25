@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>题库管理 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.content{padding:16px 20px}
+.filters{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.split{display:grid;grid-template-columns:1fr 380px;gap:14px}
+.editor .field{margin-bottom:12px}
+.opts{display:grid;gap:8px}
+.opt-row{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:13px}
+.opt-row .k{width:20px;height:20px;border-radius:5px;background:var(--soft);color:var(--primary);display:grid;place-items:center;font-size:11px;font-weight:600}
+.opt-row.right{border-color:#9FD9B6;background:#F3FCF6}
+.opt-row.right .k{background:var(--success);color:#fff}
+.mini{font-size:11.5px;color:var(--muted)}
+.chipbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chipbar span{border:1px solid var(--line);border-radius:20px;padding:4px 11px;font-size:12px;color:#54657F;background:#fff}
+.chipbar span.on{background:var(--soft);border-color:#C9D6EA;color:var(--primary);font-weight:600}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><i>考</i>职考通 · 机构管理</div>
+    <div class="grp">总览</div><a href="admin-dashboard.html"><b></b>数据看板</a>
+    <div class="grp">考务</div><a href="#"><b></b>考试计划</a><a href="#"><b></b>报名管理</a>
+      <a href="#"><b></b>成绩管理</a><a href="#"><b></b>通过率统计</a>
+    <div class="grp">题库</div><a class="on" href="#"><b></b>题目维护</a><a href="#"><b></b>章节与知识点</a>
+    <div class="grp">系统</div><a href="#"><b></b>用户管理</a><a href="#"><b></b>角色与分配菜单</a>
+      <a href="#"><b></b>公告通知</a><a href="#"><b></b>操作日志</a>
+  </aside>
+  <div class="main">
+    <div class="top"><div class="small muted">题库 / 题目维护</div>
+      <div class="row"><span class="tag t-main">机构管理员</span><div class="avatar">周</div><b class="small">周敏</b></div></div>
+    <div class="content">
+      <div class="filters">
+        <div class="select">全部工种<span>▾</span></div>
+        <div class="select">全部等级<span>▾</span></div>
+        <div class="select">全部题型<span>▾</span></div>
+        <div class="input">题干关键词</div>
+        <button class="btn primary">查询</button><button class="btn">重置</button>
+        <span class="spacer"></span><button class="btn primary">新增题目</button>
+        <button class="btn">批量导入</button>
+      </div>
+      <div class="chipbar"><span class="on">全部 1,246</span><span>单选 812</span><span>多选 286</span><span>判断 148</span>
+        <span>本周新增 24</span><span>待完善解析 7</span></div>
+
+      <div class="split">
+        <div class="card" style="overflow:hidden">
+          <table>
+            <thead><tr><th>ID</th><th>工种 / 等级</th><th>题型</th><th>题干</th><th>正确率</th><th>更新时间</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td class="mono muted">#1042</td><td>人力资源师 · 三级</td><td><span class="tag t-main">单选</span></td>
+                <td>企业在进行人力资源需求预测时，先根据历史数据…</td><td class="mono">83%</td><td class="muted">10-30 16:20</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+              <tr><td class="mono muted">#1043</td><td>人力资源师 · 三级</td><td><span class="tag t-main">多选</span></td>
+                <td>关于绩效反馈面谈的原则，下列说法正确的有…</td><td class="mono">47%</td><td class="muted">10-30 16:24</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+              <tr><td class="mono muted">#1044</td><td>电工 · 四级</td><td><span class="tag t-main">判断</span></td>
+                <td>低压电气设备的接地电阻应不大于 4Ω。</td><td class="mono">91%</td><td class="muted">10-29 10:02</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+              <tr><td class="mono muted">#1045</td><td>健康管理师 · 三级</td><td><span class="tag t-main">单选</span></td>
+                <td>体质指数（BMI）的计算公式是…</td><td class="mono">88%</td><td class="muted">10-28 09:15</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+              <tr><td class="mono muted">#1046</td><td>人力资源师 · 四级</td><td><span class="tag t-main">多选</span></td>
+                <td>劳动合同期限三个月以上不满一年的，试用期…</td><td class="mono">52%</td><td class="muted">10-27 14:38</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+              <tr><td class="mono muted">#1047</td><td>保育师 · 四级</td><td><span class="tag t-main">单选</span></td>
+                <td>幼儿每日户外活动时间一般不少于…</td><td class="mono">79%</td><td class="muted">10-26 11:20</td>
+                <td><a style="color:var(--primary)">编辑</a> <a class="muted">删除</a></td></tr>
+            </tbody>
+          </table>
+          <div class="row" style="padding:12px 14px"><span class="small muted">共 1,246 条</span><span class="spacer"></span>
+            <button class="btn">上一页</button><button class="btn primary">1</button>
+            <button class="btn">2</button><button class="btn">下一页</button></div>
+        </div>
+
+        <div class="card pad editor">
+          <div class="row" style="margin-bottom:12px"><h3>编辑题目 #1042</h3><span class="spacer"></span>
+            <span class="tag t-info">单选</span></div>
+          <div class="field"><label>工种 / 等级</label><div class="input" style="width:100%">企业人力资源管理师 · 三级</div></div>
+          <div class="field"><label>所属章节</label><div class="input" style="width:100%">人力资源规划 / 需求预测</div></div>
+          <div class="field"><label>题干</label>
+            <div class="input" style="width:100%;height:70px;align-items:flex-start;padding-top:8px;font-size:13px">
+              企业在进行人力资源需求预测时，先根据历史数据推算未来业务量，再据此推算所需人数。这种方法属于（　）。</div></div>
+          <div class="field"><label>选项（正确项打勾）</label>
+            <div class="opts">
+              <div class="opt-row"><span class="k">A</span>德尔菲法</div>
+              <div class="opt-row right"><span class="k">B</span>比率分析法</div>
+              <div class="opt-row"><span class="k">C</span>回归分析法</div>
+              <div class="opt-row"><span class="k">D</span>岗位分析法</div>
+            </div></div>
+          <div class="field"><label>解析</label>
+            <div class="input" style="width:100%;height:56px;align-items:flex-start;padding-top:8px;font-size:12.5px">
+              比率分析法以历史业务量与人员数量的比值作为基准…</div></div>
+          <div class="row"><button class="btn">取消</button><span class="spacer"></span>
+            <button class="btn primary">保存</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

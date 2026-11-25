@@ -1,0 +1,93 @@
+import request from './request'
+
+/* ---------------- 认证 ---------------- */
+export const login = (data) => request.post('/auth/login', data)
+export const register = (data) => request.post('/auth/register', data)
+export const logout = () => request.post('/auth/logout')
+export const getProfile = () => request.get('/auth/profile')
+export const updateProfile = (data) => request.put('/auth/profile', data)
+export const updatePassword = (data) => request.put('/auth/password', data)
+
+/* ---------------- 公共 ---------------- */
+export const getNotices = (params) => request.get('/notice/list', { params })
+export const getNotice = (id) => request.get(`/notice/${id}`)
+export const getDict = (type) => request.get(`/dict/${type}`)
+export const getMenuRoutes = () => request.get('/menu/routes')
+export const uploadFile = (file, bizType = 'common') => {
+  const form = new FormData()
+  form.append('file', file)
+  form.append('bizType', bizType)
+  return request.post('/file/upload', form, { headers: { 'Content-Type': 'multipart/form-data' } })
+}
+
+/* ---------------- 考试计划 / 报名 ---------------- */
+export const getPlans = (params) => request.get('/plan/list', { params })
+export const getPlan = (id) => request.get(`/plan/${id}`)
+export const submitRegistration = (data) => request.post('/registration', data)
+export const getMyRegistrations = (params) => request.get('/registration/my', { params })
+export const getRegistration = (id) => request.get(`/registration/${id}`)
+export const resubmitRegistration = (id, data) => request.put(`/registration/${id}/resubmit`, data)
+export const payRegistration = (id, data) => request.post(`/registration/${id}/pay`, data)
+
+/* ---------------- 题库练习 / 模考 ---------------- */
+export const getPractice = (params) => request.get('/question/practice', { params })
+export const getChapters = (params) => request.get('/question/chapters', { params })
+export const getProgress = (params) => request.get('/practice/progress', { params })
+export const submitAnswer = (data) => request.post('/practice/submit', data)
+export const getWrongBook = (params) => request.get('/practice/wrong', { params })
+export const removeWrong = (id) => request.delete(`/practice/wrong/${id}`)
+export const getReport = () => request.get('/practice/report')
+export const startMock = (data) => request.post('/mock-exam/start', data)
+export const getMock = (id) => request.get(`/mock-exam/${id}`)
+export const getMyMocks = () => request.get('/mock-exam/my')
+export const submitMock = (id, data) => request.post(`/mock-exam/${id}/submit`, data)
+export const appealMock = (id, data) => request.post(`/mock-exam/${id}/appeal`, data)
+export const getMyScores = () => request.get('/score/my')
+
+/* ---------------- 审核台 ---------------- */
+export const getAuditStats = () => request.get('/audit/stats')
+export const getAuditList = (params) => request.get('/audit/registration/list', { params })
+export const getAuditDetail = (id) => request.get(`/audit/registration/${id}`)
+export const auditOne = (id, data) => request.put(`/audit/registration/${id}/audit`, data)
+export const auditBatch = (data) => request.put('/audit/registration/batch', data)
+export const importScores = (file) => {
+  const form = new FormData()
+  form.append('file', file)
+  return request.post('/audit/score/import', form, { headers: { 'Content-Type': 'multipart/form-data' } })
+}
+export const getScoreList = (params) => request.get('/audit/score/list', { params })
+export const reviewScore = (id, data) => request.put(`/audit/score/${id}/review`, data)
+export const getAppeals = () => request.get('/audit/appeal/list')
+export const reviewAppeal = (id, data) => request.put(`/audit/appeal/${id}`, data)
+export const getPassRate = (params) => request.get('/admin/stat/pass-rate', { params })
+
+/* ---------------- 机构管理 ---------------- */
+export const getDashboard = () => request.get('/admin/dashboard')
+export const getAdminPlans = (params) => request.get('/admin/plan/list', { params })
+export const createPlan = (data) => request.post('/admin/plan', data)
+export const updatePlan = (id, data) => request.put(`/admin/plan/${id}`, data)
+export const deletePlan = (id) => request.delete(`/admin/plan/${id}`)
+export const getAdminRegistrations = (params) => request.get('/admin/registration/list', { params })
+export const getAdminQuestions = (params) => request.get('/admin/question/list', { params })
+export const createQuestion = (data) => request.post('/admin/question', data)
+export const updateQuestion = (id, data) => request.put(`/admin/question/${id}`, data)
+export const deleteQuestion = (id) => request.delete(`/admin/question/${id}`)
+export const getAdminScores = (params) => request.get('/admin/score/list', { params })
+export const getUsers = (params) => request.get('/admin/user/list', { params })
+export const createUser = (data) => request.post('/admin/user', data)
+export const updateUser = (id, data) => request.put(`/admin/user/${id}`, data)
+export const toggleUser = (id, status) => request.put(`/admin/user/${id}/status`, { status })
+export const deleteUser = (id) => request.delete(`/admin/user/${id}`)
+export const getRoles = () => request.get('/admin/role/list')
+export const getRoleMenus = (id) => request.get(`/admin/role/${id}/menus`)
+export const saveRoleMenus = (id, menuIds) => request.put(`/admin/role/${id}/menus`, { menuIds })
+export const getMenuTree = () => request.get('/admin/menu/list')
+export const getAssignTree = () => request.get('/admin/menu/assign-tree')
+export const createMenu = (data) => request.post('/admin/menu', data)
+export const updateMenu = (id, data) => request.put(`/admin/menu/${id}`, data)
+export const deleteMenu = (id) => request.delete(`/admin/menu/${id}`)
+export const getAdminNotices = (params) => request.get('/admin/notice/list', { params })
+export const createNotice = (data) => request.post('/admin/notice', data)
+export const updateNotice = (id, data) => request.put(`/admin/notice/${id}`, data)
+export const deleteNotice = (id) => request.delete(`/admin/notice/${id}`)
+export const getLogs = (params) => request.get('/admin/log/list', { params })

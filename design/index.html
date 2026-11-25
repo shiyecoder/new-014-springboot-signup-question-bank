@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>原型总览 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+body{padding:28px 34px}
+h1{font-size:22px;margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.col h3{font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.col h3 i{width:8px;height:8px;border-radius:2px}
+.col ul{list-style:none;padding:0;margin:0}
+.col li{padding:8px 0;border-bottom:1px dashed #EDF1F8;font-size:13px;display:flex;gap:8px}
+.col li code{font-size:12px;color:var(--muted)}
+.col li a{color:var(--primary)}
+.note{margin-top:20px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:14px}
+</style></head>
+<body>
+<h1>职业资格考证报名与题库训练系统 · 原型总览</h1>
+<p class="muted small">共 8 张可交互 HTML 稿，覆盖 3 个角色的核心页面；每张均可直接在浏览器打开并相互跳转。</p>
+<div class="cols">
+  <div class="col card pad"><h3><i style="background:#1B4FD8"></i>考生（门户）</h3>
+    <ul>
+      <li><a href="portal-home.html">首页 / 考试计划</a><code>portal-home.html</code></li>
+      <li><a href="portal-register.html">报名与材料上传</a><code>portal-register.html</code></li>
+      <li><a href="portal-practice.html">章节练习 / 错题本</a><code>portal-practice.html</code></li>
+      <li><a href="portal-mock.html">模拟考试 / 成绩申诉</a><code>portal-mock.html</code></li>
+    </ul></div>
+  <div class="col card pad"><h3><i style="background:#0E7A5F"></i>审核员（工作台）</h3>
+    <ul>
+      <li><a href="auditor-audit.html">待审队列 / 逐项核对</a><code>auditor-audit.html</code></li>
+      <li class="muted">已审记录 · 批量审核（同页 tab）</li>
+      <li class="muted">成绩导入 / 复核（同页 tab）</li>
+    </ul></div>
+  <div class="col card pad"><h3><i style="background:#B26A00"></i>机构管理员（后台）</h3>
+    <ul>
+      <li><a href="admin-dashboard.html">数据看板（6 图一屏）</a><code>admin-dashboard.html</code></li>
+      <li><a href="admin-question.html">题库维护</a><code>admin-question.html</code></li>
+      <li class="muted">考试计划 / 报名 / 成绩 / 通过率（列表页同构）</li>
+      <li class="muted">用户 / 角色分配菜单 / 菜单 / 公告 / 日志</li>
+    </ul></div>
+</div>
+<div class="note">
+  登录页：<a href="login.html" style="color:var(--primary)">login.html</a>　·　
+  设计规范：design-system.md　·　组件规范：components.md　·　图标：icons.svg<br>
+  说明：列表页统一「筛选栏 + 表格 + 右对齐分页」，复用 admin-question.html 的骨架；审核与成绩导入为同页 tab 切换，故不再单独出稿。
+</div>
+</body></html>

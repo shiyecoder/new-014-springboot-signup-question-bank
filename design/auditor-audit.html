@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>审核工作台 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.side{width:208px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+.check{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:9px}
+.check.ok{background:#F3FCF6;border-color:#CDEBD8}
+.check .box{width:18px;height:18px;border-radius:5px;background:var(--success);color:#fff;display:grid;place-items:center;font-size:11px}
+.check .box.no{background:#fff;border:1px solid #C9D6EA;color:transparent}
+.doc{display:flex;align-items:center;gap:10px;font-size:13px}
+.doc .thumb{width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,#E8EEF9,#D6E1F5);display:grid;place-items:center;font-size:11px;color:#4C5F7D}
+.split{display:grid;grid-template-columns:1.28fr .72fr;gap:14px}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side side">
+    <div class="brand"><i>审</i>职考通 · 审核台</div>
+    <div class="grp">工作台</div>
+    <a class="on" href="#"><b></b>待审报名</a>
+    <a href="#"><b></b>已审记录</a>
+    <a href="#"><b></b>成绩导入</a>
+    <a href="#"><b></b>成绩复核</a>
+    <div class="grp">其他</div>
+    <a href="#"><b></b>公告通知</a>
+    <a href="#"><b></b>个人信息</a>
+  </aside>
+  <div class="main">
+    <div class="top"><div class="small muted">工作台 / 待审报名</div>
+      <div class="row"><span class="tag t-main">审核员</span><div class="avatar">李</div><b class="small">李静</b>
+        <a class="small muted">退出</a></div></div>
+    <div class="content">
+      <div class="kpis">
+        <div class="kpi"><div class="label">待审总数</div><div class="value mono">37</div><div class="foot">含退回重提 9</div></div>
+        <div class="kpi"><div class="label">今日已审</div><div class="value mono">18</div><div class="foot">通过 12 / 退回 6</div></div>
+        <div class="kpi"><div class="label">平均处理时长</div><div class="value mono">4.2h</div><div class="foot">目标 ≤ 8h</div></div>
+        <div class="kpi"><div class="label">待复核成绩</div><div class="value mono" style="color:var(--accent)">5</div><div class="foot">录入后需复核发布</div></div>
+      </div>
+
+      <div class="split">
+        <div class="card">
+          <div class="pad" style="padding-bottom:10px">
+            <div class="row"><h3>待审队列</h3><span class="spacer"></span>
+              <div class="select" style="width:170px">全部工种<span>▾</span></div>
+              <button class="btn primary">批量通过（3）</button></div>
+          </div>
+          <table>
+            <thead><tr><th><input type="checkbox"></th><th>报名号</th><th>姓名</th><th>考试计划</th>
+              <th>材料</th><th>提交时间</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox" checked></td><td class="mono">ZK202610280017</td><td>张伟</td>
+                <td>人力资源管理师 · 三级</td><td>3/3 齐</td><td class="muted">10-28 09:41</td>
+                <td><span class="tag t-wait">待复审</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+              <tr><td><input type="checkbox" checked></td><td class="mono">ZK202610290042</td><td>李娜</td>
+                <td>健康管理师 · 三级</td><td>3/3 齐</td><td class="muted">10-29 11:08</td>
+                <td><span class="tag t-wait">待审核</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+              <tr><td><input type="checkbox" checked></td><td class="mono">ZK202610290055</td><td>王强</td>
+                <td>电工 · 四级</td><td>4/4 齐</td><td class="muted">10-29 13:26</td>
+                <td><span class="tag t-wait">待审核</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+              <tr><td><input type="checkbox"></td><td class="mono">ZK202610290061</td><td>陈晨</td>
+                <td>人力资源管理师 · 四级</td><td>2/3 缺</td><td class="muted">10-29 15:02</td>
+                <td><span class="tag t-no">缺工作证明</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+              <tr><td><input type="checkbox"></td><td class="mono">ZK202610300003</td><td>赵敏</td>
+                <td>健康管理师 · 三级</td><td>3/3 齐</td><td class="muted">10-30 08:55</td>
+                <td><span class="tag t-wait">待审核</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+              <tr><td><input type="checkbox"></td><td class="mono">ZK202610300014</td><td>孙磊</td>
+                <td>电工 · 四级</td><td>3/4 缺</td><td class="muted">10-30 09:31</td>
+                <td><span class="tag t-no">缺学历证书</span></td><td><a style="color:var(--primary)">审核</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card pad">
+          <div class="row" style="margin-bottom:12px"><h3>审核详情</h3><span class="spacer"></span>
+            <span class="tag t-wait">ZK202610280017</span></div>
+          <div class="small muted">张伟 · 人力资源管理师（三级）· 2026-12-19</div>
+          <div style="border-top:1px solid var(--line);margin:12px 0"></div>
+          <b class="small">材料清单（3 项）</b>
+          <div style="margin-top:9px">
+            <div class="check ok"><span class="box">✓</span><div style="flex:1"><b style="font-size:13px">学历证书</b>
+              <div class="small muted">学历证明.jpg · 1.2MB</div></div><a class="small" style="color:var(--primary)">预览</a></div>
+            <div class="check ok"><span class="box">✓</span><div style="flex:1"><b style="font-size:13px">工作年限证明</b>
+              <div class="small muted">工作证明.jpg · 0.9MB · 二次提交</div></div><a class="small" style="color:var(--primary)">预览</a></div>
+            <div class="check ok"><span class="box">✓</span><div style="flex:1"><b style="font-size:13px">白底证件照</b>
+              <div class="small muted">证件照.jpg · 340KB</div></div><a class="small" style="color:var(--primary)">预览</a></div>
+          </div>
+          <div style="border-top:1px solid var(--line);margin:12px 0"></div>
+          <b class="small">审核意见</b>
+          <div class="input" style="width:100%;height:64px;align-items:flex-start;padding-top:9px;color:#94A3B8;margin-top:8px">
+            退回时必填，通过时可留空
+          </div>
+          <div class="row" style="margin-top:12px"><button class="btn" style="flex:1;border-color:#F0B4B4;color:var(--danger)">退回补正</button>
+            <button class="btn primary" style="flex:1">通过审核</button></div>
+          <div class="small muted" style="margin-top:10px">通过后考生即可缴费，系统自动生成准考证。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

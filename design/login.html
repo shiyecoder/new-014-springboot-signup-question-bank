@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>登录 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+body{display:grid;place-items:center;min-height:100vh;background:#0E1B33}
+.mask{position:fixed;inset:0;background:radial-gradient(1200px 600px at 20% 20%,#1B3E86 0%,#0E1B33 60%)}
+.card{position:relative;width:940px;min-height:540px;display:grid;grid-template-columns:1.02fr .98fr;background:#fff;
+  border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.left{padding:44px 40px;background:linear-gradient(160deg,#12245C 0%,#1B4FD8 100%);color:#DCE6FF;display:flex;flex-direction:column}
+.left h1{color:#fff;font-size:27px;line-height:1.42;margin-top:26px}
+.left .slogan{color:#AFBFF0;font-size:13.5px;margin-top:12px;line-height:1.85}
+.left ul{list-style:none;padding:0;margin:26px 0 0}
+.left li{position:relative;padding-left:18px;margin-bottom:13px;font-size:13px;color:#D5E0FB}
+.left li:before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:#7AA0FF}
+.left li b{color:#fff;margin-right:6px}
+.left .foot{margin-top:auto;font-size:12px;color:#8FA6DC;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.right{padding:44px 42px;display:flex;flex-direction:column}
+.right h2{font-size:22px}
+.right .sub{color:var(--muted);font-size:12.5px;margin:8px 0 24px}
+.chip{display:inline-flex;gap:6px;align-items:center;height:24px;padding:0 9px;border-radius:6px;background:var(--soft);
+  color:var(--primary);font-size:12px;margin-bottom:6px}
+.input.tall{height:44px;width:100%;font-size:14px;margin-bottom:14px;color:#94A3B8}
+.btn.lg{width:100%;margin-top:6px}
+.demo{margin-top:24px;border-top:1px dashed var(--line);padding-top:16px}
+.demo .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.demo .tags span{border:1px solid #C9D6EA;color:var(--primary);border-radius:6px;font-size:12px;padding:3px 8px}
+.roles{margin-top:auto;font-size:12px;color:var(--muted)}
+</style></head>
+<body>
+<div class="mask"></div>
+<div class="card">
+  <section class="left">
+    <div class="row"><i style="width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-style:normal">证</i>
+      <b style="color:#fff;font-size:16px">职考通 · 考证服务平台</b></div>
+    <h1>报名、刷题、模考、查分<br>一个入口走完</h1>
+    <p class="slogan">材料在线提交、审核进度可查，练习与模考记录直接汇成学情报告，机构按批次看通过率。</p>
+    <ul>
+      <li><b>报名审核</b>材料清单逐项打勾，缺项一键退回补正</li>
+      <li><b>题库训练</b>按工种等级分章节，错题自动收录</li>
+      <li><b>模拟考试</b>真实时长组卷，交卷即出分与解析</li>
+    </ul>
+    <div class="foot">考生 · 审核员 · 机构管理员 三端分离，按角色进入对应工作台</div>
+  </section>
+  <section class="right">
+    <h2>登录</h2>
+    <p class="sub">使用报名手机号或机构分配账号登录</p>
+    <span class="chip">2026 年上半年批次报名中 · 截止 12 月 20 日</span>
+    <div class="input tall">请输入账号 / 手机号</div>
+    <div class="input tall">请输入密码</div>
+    <div class="row small" style="margin-bottom:14px"><span class="muted">记住登录状态</span><span class="spacer"></span>
+      <a style="color:var(--primary)">忘记密码？</a></div>
+    <button class="btn primary lg">进入系统</button>
+    <div class="demo">
+      <div class="small muted">演示账号（点击填入）</div>
+      <div class="tags"><span>考生 13800001111</span><span>审核员 auditor</span><span>管理员 admin</span></div>
+    </div>
+    <div class="roles">考生首次使用？<a style="color:var(--primary)">手机号注册</a></div>
+  </section>
+</div>
+</body></html>

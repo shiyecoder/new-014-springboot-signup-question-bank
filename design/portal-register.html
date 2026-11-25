@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>报名与材料 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.steps{display:flex;gap:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:16px}
+.step{flex:1;display:flex;align-items:center;gap:10px;position:relative}
+.step .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:600;
+  background:#EEF2F8;color:var(--muted)}
+.step.done .n{background:var(--success);color:#fff}.step.now .n{background:var(--primary);color:#fff}
+.step .t{font-size:13px}.step .t small{display:block;color:var(--muted);font-size:11.5px}
+.step:after{content:"";position:absolute;right:14px;top:13px;width:calc(100% - 150px);height:1px;background:var(--line)}
+.step:last-child:after{display:none}
+.layout{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.up{border:1px dashed #C9D6EA;border-radius:10px;padding:14px;display:flex;align-items:center;gap:12px;margin-bottom:12px;background:#FCFDFF}
+.up .ic{width:34px;height:34px;border-radius:9px;background:var(--soft);color:var(--primary);display:grid;place-items:center;font-size:12px}
+.up .ok{color:var(--success);font-size:12px;font-weight:600}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding:0 0 18px 20px;border-left:2px solid var(--line)}
+.timeline li:last-child{border-color:transparent;padding-bottom:0}
+.timeline li:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--primary)}
+.timeline li.ok:before{background:var(--success)}.timeline li.wait:before{background:var(--warning)}
+.timeline b{font-size:13px}.timeline .m{font-size:12px;color:var(--muted)}
+.pay{background:linear-gradient(135deg,#1B4FD8,#3A6BEA);color:#fff;border-radius:14px;padding:18px;margin-top:14px}
+.pay .amt{font-size:30px;font-weight:700;letter-spacing:-1px}
+</style></head>
+<body>
+<nav class="nav"><div class="logo"><i>证</i>职考通</div>
+  <a href="portal-home.html">首页</a><a class="on" href="portal-register.html">我的报名</a>
+  <a href="portal-practice.html">题库练习</a><a href="portal-mock.html">模拟考试</a><a href="#">我的成绩</a>
+  <span class="spacer"></span><div class="row small"><div class="avatar">张</div><b>张伟</b></div></nav>
+<div class="wrap">
+  <div class="row" style="margin-bottom:14px"><h2>企业人力资源管理师（三级）· 报名</h2>
+    <span class="spacer"></span><span class="tag t-wait">材料已退回 · 待补正</span></div>
+
+  <div class="steps">
+    <div class="step done"><div class="n">1</div><div class="t">填写资料<small>已提交</small></div></div>
+    <div class="step done"><div class="n">2</div><div class="t">上传材料<small>3 项已上传</small></div></div>
+    <div class="step now"><div class="n">3</div><div class="t">材料审核<small>退回补正 1 项</small></div></div>
+    <div class="step"><div class="n">4</div><div class="t">在线缴费<small>审核通过后开放</small></div></div>
+    <div class="step"><div class="n">5</div><div class="t">下载准考证<small>缴费次日开放</small></div></div>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="card pad">
+        <h3 style="margin-bottom:14px">考生信息</h3>
+        <div class="form-grid">
+          <div class="field"><label>姓名</label><div class="input" style="width:100%">张伟</div></div>
+          <div class="field"><label>身份证号</label><div class="input" style="width:100%">3201**********0417</div></div>
+          <div class="field"><label>手机号</label><div class="input" style="width:100%">138 0000 1111</div></div>
+          <div class="field"><label>报考工种 / 等级</label><div class="input" style="width:100%">企业人力资源管理师 / 三级</div></div>
+        </div>
+      </div>
+
+      <div class="card pad" style="margin-top:14px">
+        <div class="row" style="margin-bottom:12px"><h3>材料清单</h3><span class="spacer"></span>
+          <span class="small muted">共 3 项，单张 ≤5MB，支持 jpg/png/pdf</span></div>
+        <div class="up"><div class="ic">01</div><div style="flex:1"><b>学历证书</b><div class="small muted">已上传 · 学历证明.jpg</div></div>
+          <span class="ok">已通过</span></div>
+        <div class="up" style="border-color:#F0B4B4;background:#FFF9F9"><div class="ic" style="background:#FDEBEB;color:var(--danger)">02</div>
+          <div style="flex:1"><b>工作年限证明</b><div class="small" style="color:var(--danger)">退回原因：证明未加盖单位公章，请重新上传</div></div>
+          <button class="btn primary">重新上传</button></div>
+        <div class="up"><div class="ic">03</div><div style="flex:1"><b>白底证件照</b><div class="small muted">已上传 · 证件照.jpg</div></div>
+          <span class="ok">已通过</span></div>
+        <div class="row small muted" style="margin-top:4px"><span>审核员：李静 · 2026-10-29 14:22</span></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card pad">
+        <h3 style="margin-bottom:12px">审核进度</h3>
+        <ul class="timeline">
+          <li class="ok"><b>提交报名</b><div class="m">2026-10-28 09:41 · 报名号 ZK202610280017</div></li>
+          <li class="ok"><b>材料初审通过</b><div class="m">2026-10-28 15:02 · 学历证书、证件照核验无误</div></li>
+          <li class="wait"><b>退回补正</b><div class="m">2026-10-29 14:22 · 工作年限证明需加盖公章</div></li>
+          <li><b style="color:var(--muted)">等待重新提交</b><div class="m">补正后 1 个工作日内复审</div></li>
+        </ul>
+      </div>
+      <div class="pay">
+        <div class="small" style="color:#C9D6F5">待缴费用（审核通过后开放）</div>
+        <div class="amt mono">¥ 380.00</div>
+        <div class="small" style="color:#C9D6F5;margin-top:6px">材料未通过审核不可缴费</div>
+        <button class="btn" style="margin-top:14px;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3);color:#fff;width:100%" disabled>去缴费</button>
+      </div>
+      <div class="card pad" style="margin-top:14px">
+        <h3 style="margin-bottom:10px">准考证</h3>
+        <div class="small muted">缴费成功后自动生成，可下载 PDF 并打印。</div>
+        <div class="row" style="margin-top:10px"><span class="tag t-info">暂未生成</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>模拟考试 · 职考通</title>
+<link rel="stylesheet" href="assets/mock.css">
+<style>
+.top-bar{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:12px 18px;margin-bottom:14px}
+.timer{background:var(--accent);color:#fff;border-radius:10px;padding:6px 14px;font-size:18px;font-weight:700;letter-spacing:1px}
+.layout{display:grid;grid-template-columns:1fr 268px;gap:16px}
+.q{font-size:15.5px;line-height:1.85;color:var(--ink);margin:8px 0 16px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin-bottom:9px}
+.opt .k{width:22px;height:22px;border-radius:6px;background:#EEF2F8;color:#54657F;display:grid;place-items:center;font-size:12px;font-weight:600;flex-shrink:0}
+.opt.on{border-color:var(--primary);background:#F7FAFF}.opt.on .k{background:var(--primary);color:#fff}
+.sheet{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
+.sheet span{height:30px;border-radius:7px;background:#F2F5FA;color:#54657F;display:grid;place-items:center;font-size:12px}
+.sheet span.done{background:#E7F7EE;color:#0E7A3E}.sheet span.cur{background:var(--primary);color:#fff}
+.sheet span.flag{background:#FFF4E3;color:#B26A00}
+.result{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center}
+.score{text-align:center}
+.score .n{font-size:52px;font-weight:700;color:var(--success);letter-spacing:-2px;line-height:1}
+.score .t{font-size:12.5px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kv div{background:#F7F9FD;border-radius:10px;padding:10px 12px}
+.kv b{display:block;font-size:19px;color:var(--ink)}
+.kv span{font-size:11.5px;color:var(--muted)}
+.appeal{border:1px solid #F5D9AE;background:#FFFBF3;border-radius:10px;padding:12px 14px;font-size:12.5px;color:#8A5A00;margin-top:14px}
+</style></head>
+<body>
+<nav class="nav"><div class="logo"><i>证</i>职考通</div>
+  <a href="portal-home.html">首页</a><a href="portal-register.html">我的报名</a>
+  <a href="portal-practice.html">题库练习</a><a class="on" href="portal-mock.html">模拟考试</a><a href="#">我的成绩</a>
+  <span class="spacer"></span><div class="row small"><div class="avatar">张</div><b>张伟</b></div></nav>
+<div class="wrap">
+  <div class="top-bar">
+    <div><div class="small muted">正在进行</div><b>人力资源管理师（三级）· 全真模考（第 3 套）</b></div>
+    <span class="spacer"></span>
+    <div class="small muted">剩余时间</div><div class="timer mono">01:12:36</div>
+    <button class="btn primary">交卷</button>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="card pad">
+        <div class="row small"><span class="tag t-main">多选题</span><span class="muted">第 46 题 / 共 100 题</span>
+          <span class="spacer"></span><span class="muted">本套已答 45 题</span></div>
+        <div class="q">关于绩效反馈面谈的原则，下列说法正确的有（　　）。</div>
+        <div class="opt on"><span class="k">A</span><div>以具体行为事实为依据，避免评价人格</div></div>
+        <div class="opt on"><span class="k">B</span><div>先肯定成绩，再讨论需改进的方面</div></div>
+        <div class="opt"><span class="k">C</span><div>由主管单向宣布考核结果，考生不得申辩</div></div>
+        <div class="opt on"><span class="k">D</span><div>共同商定下一周期的改进目标与时限</div></div>
+        <div class="row" style="margin-top:14px"><button class="btn">上一题</button><button class="btn">标记待定</button>
+          <span class="spacer"></span><button class="btn primary">下一题</button></div>
+      </div>
+
+      <div class="card pad" style="margin-top:14px">
+        <div class="row" style="margin-bottom:14px"><h3>交卷结果（示例）</h3><span class="spacer"></span>
+          <span class="tag t-ok">已交卷 · 2026-10-30 20:41</span></div>
+        <div class="result">
+          <div class="score"><div class="n mono">82</div><div class="t">总分 100 · 及格线 60</div>
+            <span class="tag t-ok" style="margin-top:8px">通过</span></div>
+          <div class="kv">
+            <div><b class="mono">46</b><span>答对题数</span></div>
+            <div><b class="mono">18</b><span>答错题数</span></div>
+            <div><b class="mono">72′10″</b><span>实际用时</span></div>
+            <div><b class="mono">7</b><span>新增错题</span></div>
+          </div>
+        </div>
+        <div class="appeal">对判分有异议？交卷后 <b class="mono">10 分钟</b> 内可提交一次申诉重判，逾期不再受理。当前剩余 06:32。</div>
+        <div class="row" style="margin-top:12px"><button class="btn">查看解析</button>
+          <button class="btn" style="border-color:#E8A03C;color:#B26A00">提交申诉</button>
+          <span class="spacer"></span><button class="btn primary">再练一套</button></div>
+      </div>
+    </div>
+
+    <div class="card pad">
+      <div class="row"><h3 style="font-size:15px">答题卡</h3><span class="spacer"></span><span class="small muted">100 题</span></div>
+      <div class="sheet">
+        <span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="done">4</span><span class="done">5</span><span class="done">6</span>
+        <span class="done">7</span><span class="done">8</span><span class="done">9</span><span class="flag">10</span><span class="done">11</span><span class="done">12</span>
+        <span class="done">13</span><span class="done">14</span><span class="done">15</span><span class="done">16</span><span class="done">17</span><span class="done">18</span>
+        <span class="done">19</span><span class="done">20</span><span class="done">21</span><span class="done">22</span><span class="done">23</span><span class="done">24</span>
+        <span class="done">25</span><span class="done">26</span><span class="done">27</span><span class="done">28</span><span class="done">29</span><span class="done">30</span>
+        <span class="done">31</span><span class="done">32</span><span class="done">33</span><span class="done">34</span><span class="done">35</span><span class="done">36</span>
+        <span class="done">37</span><span class="done">38</span><span class="done">39</span><span class="done">40</span><span class="done">41</span><span class="done">42</span>
+        <span class="done">43</span><span class="done">44</span><span class="done">45</span><span class="cur">46</span><span>47</span><span>48</span>
+        <span>49</span><span>50</span><span>51</span><span>52</span><span>53</span><span>54</span>
+      </div>
+      <div class="row small" style="margin-top:14px;gap:14px">
+        <span class="row" style="gap:6px"><i class="dot" style="background:#E7F7EE;border:1px solid #9FD9B6"></i>已答</span>
+        <span class="row" style="gap:6px"><i class="dot" style="background:#FFF4E3"></i>待定</span>
+        <span class="row" style="gap:6px"><i class="dot" style="background:var(--primary)"></i>当前</span>
+      </div>
+      <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:12px" class="small muted">
+        考试规则：单选 1 分、多选 2 分、判断 1 分；多选漏选不得分；交卷后不可修改。
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
